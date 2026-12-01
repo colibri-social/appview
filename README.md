@@ -1,5 +1,10 @@
 # appview
 
+> [!IMPORTANT]
+> This repository has been replaced by https://github.com/colibri-social/api.
+
+---
+
 The AT Protocol Application View (AppView) that sits behind [colibri.social](https://colibri.social). See the docs at <https://colibri.social/docs>. Use via <https://api.colibri.social>.
 
 ## Getting started
